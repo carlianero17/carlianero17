@@ -1,16 +1,30 @@
-## Hi there 👋
+# Carliane Batista — Analista de Dados Sênior
 
-<!--
-**carlianero17/carlianero17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Atuo como Analista de Dados Sênior (função) no Grupo Telecom Provider, onde trabalho desde fevereiro de 2018. Meu cargo formal é Auxiliar Administrativo, com evolução gradual para a área de dados, com foco em integração e automação de dados.
 
-Here are some ideas to get you started:
+## Destaques
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Migração de ERP envolvendo aproximadamente 110 mil clientes/registros.
+- Economia anual estimada de R$ 540 mil.
+- Pipelines Python mensais de auditoria de dados.
+- Aproximadamente 6 dashboards em Power BI/Power Query.
+
+## Stack
+
+- SQL Server e MySQL
+- Python e pandas
+- Power BI, Power Query e Excel avançado
+- APIs REST (OAuth/JWT/webhooks)
+- Git/GitHub
+- ETL/ELT
+
+Formação complementar em cloud: Google Cloud e AWS.
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/carliane-batista-dados-ti/)
+- [Credly](https://credly.com/users/carliane-batista)
+
+## Interesse
+
+Tenho interesse em oportunidades remotas em Dados/BI.
