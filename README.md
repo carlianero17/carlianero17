@@ -28,8 +28,9 @@ Formação complementar em cloud: Google Cloud e AWS.
 ## Interesse
 
 Tenho interesse em oportunidades remotas em Dados/BI.
+
 ## Formação
 
-- Bacharelado em Sistemas de Informação — Universidade Pitágoras Unopar Anhanguera (Unopar), conclusão prevista para julho de 2026.
+- Bacharelado em Sistemas de Informação — Universidade Pitágoras Unopar Anhanguera (Unopar), conclusão em julho de 2026.
 - [Kaggle — Advanced SQL](https://www.kaggle.com/learn/certification/carlianebatista/advanced-sql) (dezembro de 2026).
 - [Currículo Lattes](http://lattes.cnpq.br/0198609229996503)
